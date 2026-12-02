@@ -49,6 +49,7 @@ Denna workshop fokuserar på Scrums tre artefakter, deras tillhörande åtagande
   * **Bryt ned till Tasks:** Välj ut 2–3 User Stories och bryt ned dem till konkreta tekniska tasks (t.ex. domänklasser, databas/persistering, valideringsregler, gränssnitt och JUnit 5-tester).
 * **Steg 2 – Planning Poker i Distansmiljö (25 min):**
   * Genomför en estimeringsrunda med Planning Poker (Story Points).
+  * [Planning Poker -digital](https://www.planning-poker.info/en)
   * **Små grupper (2–3 personer):** Tillämpa *"Blind Show"* – båda/alla räknar till tre och visar sitt kort samtidigt så att ingen påverkar den andra i förväg.
   * Diskutera avvikelser (t.ex. en 2:a vs. en 8:a) och uppnå konsensus kring komplexitet, osäkerhet och risk.
 
