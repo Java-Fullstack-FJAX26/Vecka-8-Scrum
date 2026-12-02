@@ -48,6 +48,8 @@ Denna workshop fokuserar på Scrums tre artefakter, deras tillhörande åtagande
   * **Formulera Sprint Goal:** Utvecklarna enas om och formulerar sitt eget **Sprint Goal** för den första sprinten baserat på de stories de bedömer är mest värdefulla att börja med.
   * **Bryt ned till Tasks:** Välj ut 2–3 User Stories och bryt ned dem till konkreta tekniska tasks (t.ex. domänklasser, databas/persistering, valideringsregler, gränssnitt och JUnit 5-tester).
 * **Steg 2 – Planning Poker i Distansmiljö (25 min):**
+  * Estimera tasks och nå konsensus med planning poker. 
+  * [Planning Poker](https://www.youtube.com/watch?v=naZJdIfJqho) är en bra film, denna kompletterar den första [Story Points- vad är det?](https://www.youtube.com/watch?v=Und8DgcUQf8)
   * Genomför en estimeringsrunda med Planning Poker (Story Points).
   * [Planning Poker -digital](https://www.planning-poker.info/en) eller [Pointing Poker](https://pointingpoker.com/) är bra gratis verktyg
   * **Små grupper (2–3 personer):** Tillämpa *"Blind Show"* – båda/alla räknar till tre och visar sitt kort samtidigt så att ingen påverkar den andra i förväg.
