@@ -51,8 +51,8 @@ Denna workshop fokuserar på Scrums tre artefakter, deras tillhörande åtagande
   * Estimera tasks och nå konsensus med planning poker. 
   * [Planning Poker](https://www.youtube.com/watch?v=naZJdIfJqho) är en bra film, denna kompletterar den första [Story Points- vad är det?](https://www.youtube.com/watch?v=Und8DgcUQf8)
   * Genomför en estimeringsrunda med Planning Poker (Story Points).
-  * [Planning Poker -digital](https://www.planning-poker.info/en) eller [Pointing Poker](https://pointingpoker.com/) är bra gratis verktyg
-  * **Små grupper (2–3 personer):** Tillämpa *"Blind Show"* – båda/alla räknar till tre och visar sitt kort samtidigt så att ingen påverkar den andra i förväg.
+  * [Planning Poker -digital](https://www.planning-poker.info/en) (bäst) eller denna [Pointing Poker](https://pointingpoker.com/) (lite konstiga siffror, men ok) är bra gratis verktyg
+  * **Små grupper (3-5 personer):** Tillämpa *"Blind Show"* – båda/alla räknar till tre och visar sitt kort samtidigt så att ingen påverkar den andra i förväg.
   * Diskutera avvikelser (t.ex. en 2:a vs. en 8:a) och uppnå konsensus kring komplexitet, osäkerhet och risk.
 
 ---
