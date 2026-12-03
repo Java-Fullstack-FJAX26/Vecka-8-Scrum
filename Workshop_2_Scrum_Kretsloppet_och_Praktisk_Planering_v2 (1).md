@@ -1,11 +1,11 @@
 # Workshop 2 – Scrum: Kretsloppet, Artefakter & Praktisk Planering
 
-## 🎯 Översikt & Syfte
+##  Översikt & Syfte
 Denna workshop fokuserar på Scrums tre artefakter, deras tillhörande åtaganden (*Commitments*) samt de tidsboxade händelserna. Genom distansövningar får studenterna i sina ordinarie Boilerroom-grupper (2–5 personer) träna på att bryta ned produktmål till konkreta backlog-objekt, formulera sitt eget **Sprint Goal**, estimera arbete i grupp samt simulera de viktigaste Scrum-mötena.
 
 ---
 
-## 📚 Del 1:  Artefakter, Åtaganden & Händelser
+##  Del 1:  Artefakter, Åtaganden & Händelser
 
 1. **De 3 Artefakterna & deras Åtaganden (Commitments)**
    * **Product Backlog** ➔ *Product Goal* (Långsiktigt mål som sätts av Produktägaren).
@@ -22,7 +22,7 @@ Denna workshop fokuserar på Scrums tre artefakter, deras tillhörande åtagande
 
 ---
 
-## 🛠️ Del 2: Distansövningar för Grupper 2–5 personer
+## Del 2: Distansövningar för Grupper 3–5 personer
 
 ### Övning 2A: Backlog Refinement, Sprint Goal & Estimering (40 min)
 * **Verktyg:** Digital tavla (Miro / GitHub Projects / motsvarande) + Planning Poker-app.
@@ -41,7 +41,7 @@ Denna workshop fokuserar på Scrums tre artefakter, deras tillhörande åtagande
 
 ---
 
-#### 🔄 Arbetssteg för Övning 2A:
+#### Arbetssteg för Övning 2A:
 
 * **Steg 1 – Formulera teamets eget Sprint Goal & Task-nedbrytning (15 min):**
   * Gruppen granskar Product Backlog-objekten ovan.
