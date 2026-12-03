@@ -28,11 +28,11 @@ Denna workshop fokuserar på Scrums tre artefakter, deras tillhörande åtagande
 * **Verktyg:** Digital tavla (Miro / GitHub Projects / motsvarande) + Planning Poker-app.
 * **Viktig Scrum-princip:** Kursledaren/PO tillhandahåller endast **Product Goal** och användarberättelser (*User Stories*). **Teamet självt ansvarar för att formulera sitt eget Sprint Goal** under sin planering utifrån vad de väljer att ta sig an!
 
-#### 🚜 Fiktivt Produktscenario: Fleet Management (Entreprenadmaskiner)
+####  Fiktivt Produktscenario: Fleet Management (Entreprenadmaskiner)
 * **Använd den fork av [FleetManagmentrepo](https://github.com/Java-Fullstack-FJAX26/git-verkstad-pass-4)** som ni jobbade med i förra veckan.
 * **Product Goal (Från PO):** *"Skapa en central digital plattform för spårning av maskinparkens driftstatus, förebyggande underhåll och förarallokering med hög driftsäkerhet."*
 
-#### 📋 Product Backlog (User Stories – Beskriver VAD, inte HUR):
+####  Product Backlog (User Stories – Beskriver VAD, inte HUR):
 1. **Statusspårning:** Som platschef vill jag kunna se realtidsstatus (`REDO`, `I_DRIFT`, `SERVICE_KRÄVS`) för alla entreprenadmaskiner samt kunna filtrera på maskintyper (t.ex. Grävmaskin, Vält, Hjullastare, Dumper), så att jag kan planera byggarbetsplatsens resurser.
 2. **Förebyggande service & Larm:** Som verkstadsansvarig vill jag få ett automatiskt larm när en maskin passerar en drifttimmesgräns (t.ex. 200h) samt kunna boka in förebyggande service och sätta maskinens status till `UNDER_SERVICE`.
 3. **Förarallokering & Behörighet:** Som projektledare vill jag kunna tilldela licensierade förare till specifika maskiner och få en varning om föraren saknar rätt körkortsklass (t.ex. C/CE eller traktorkort), så att vi uppfyller alla säkerhetskrav.
